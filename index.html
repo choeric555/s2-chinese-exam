@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#131b3a" />
+  <meta name="application-name" content="強攻初二" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="強攻初二" />
+  <title>強心法 之 強攻初二上考 by YK CHO</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png?v=3" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png?v=3" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png?v=3" />
+  <link rel="manifest" href="./manifest.json?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css?v=3" />
+</head>
+<body>
+  <!-- 過關金箔慶祝畫布 -->
+  <canvas id="confettiCanvas" class="confetti-canvas hidden"></canvas>
+
+  <!-- 頂部玄靛鎏金導覽列 -->
+  <header id="topBar" class="top-bar hidden">
+    <div class="top-bar-inner">
+      <div class="brand-mini" id="topBrandBtn" role="button" tabindex="0">
+        <span class="crest-mini crest-mini-calligraphy"><img src="./icons/crest-qiang-gold.png?v=3" alt="強" class="crest-calligraphy-img" /></span>
+        <div class="brand-mini-stack">
+          <span class="brand-mini-text">強攻初二上考</span>
+          <span class="brand-mini-sub">龍門金榜溫習殿</span>
+        </div>
+      </div>
+      <div class="top-bar-right">
+        <span id="userRankPill" class="rank-mini-pill hidden"></span>
+        <span id="userBadge" class="user-badge"></span>
+        <button id="topSyncBtn" class="btn-icon hidden" title="重新整理最新雲端資料">🔄</button>
+        <button id="topHomeBtn" class="btn-ghost-sm">登出／切換身份</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主內容動態渲染容器 -->
+  <main id="appRoot" class="app-root"></main>
+
+  <!-- 全域確認彈窗 -->
+  <div id="modalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div id="modalIcon" class="modal-icon">⚠️</div>
+      <h3 id="modalTitle" class="modal-title"></h3>
+      <div id="modalBody" class="modal-body"></div>
+      <div id="modalActions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- 輕提示 Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- 核心模組（前端零洩漏：不內嵌學生名單、電郵、管理員密碼或完整試題庫；完整試題庫於登入驗證後自後端動態載入記憶體） -->
+  <script src="./js/config.js?v=3"></script>
+  <script src="./js/study_tools.js?v=3"></script>
+  <script src="./js/demo_questions.js?v=3"></script>
+  <script src="./js/grading.js?v=3"></script>
+  <script src="./js/storage.js?v=3"></script>
+  <script src="./js/app.js?v=3"></script>
+</body>
+</html>
